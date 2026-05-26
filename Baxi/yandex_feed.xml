@@ -1,84 +1,511 @@
 <?xml version='1.0' encoding='UTF-8'?>
-<yml_catalog date="2026-05-26T09:25+03:00">
-  <!-- Сгенерировано: 2026-05-26 09:25 МСК | Источник: https://baxi.ru/catalog.xml | Товаров: 4 | В наличии: 2 | Обновлено цен: 4 | Обновлено остатков: 4 -->
+<yml_catalog date="2026-05-26T14:50:04+03:00">
+  <!-- Сгенерировано: 2026-05-26 14:50 МСК | Источник Excel | Всего: 16 | В наличии: 16 | Нет остатков: 0 | Скрыто/Архив: 0 -->
   <shop>
-    <name>Тепло в доме</name>
-    <company>ООО Тепло</company>
-    <url>https://teplo.ru</url>
+    <name></name>
+    <company></company>
+    <url>https://kit5577.yastore.yandex.ru</url>
     <currencies>
       <currency id="RUB" rate="1"/>
     </currencies>
     <categories>
-      <category id="1">Газовые котлы</category>
-      <category id="2" parentId="1">Настенные котлы</category>
-      <category id="3" parentId="1">Напольные котлы</category>
-      <category id="4">Водонагреватели</category>
+      <category id="2">Не указана</category>
+      <category id="639" parentId="2">Котлы</category>
+      <category id="128" parentId="639">Котлы газовые настенные</category>
+      <category id="647" parentId="128">Традиционные котлы</category>
+      <category id="648" parentId="128">Конденсационные котлы</category>
+      <category id="640" parentId="2">Водонагреватель</category>
+      <category id="522" parentId="639">Комплектующие для котлов</category>
+      <category id="644" parentId="2">Аксессуары для котлов</category>
+      <category id="645" parentId="639">Газовый напольный котел</category>
+      <category id="643" parentId="639">Электрические котлы AMPERA</category>
+      <category id="444" parentId="2">Дымоходы</category>
+      <category id="113">Baxi</category>
+      <category id="3">Строительство и ремонт</category>
+      <category id="6" parentId="3">Отопление</category>
+      <category id="7" parentId="6">Газовый котел</category>
     </categories>
     <offers>
-      <offer id="A7722071" available="true">
-        <name>BAXI ECO Life 1.24F</name>
+      <offer id="109953" available="true">
+        <name>Котёл газовый настенный Baxi ECO Nova 1.31 F 31 кВт</name>
         <vendor>BAXI</vendor>
-        <vendorCode>A7722071</vendorCode>
-        <url>https://baxi.ru/catalog/gazovye-kotly/eco-life-124f/</url>
-        <price>71990</price>
+        <vendorCode>100023942</vendorCode>
+        <url>https://kit5577.yastore.yandex.ru/catalog/109953/</url>
+        <price>81010</price>
+        <oldprice>108015</oldprice>
         <currencyId>RUB</currencyId>
-        <categoryId>2</categoryId>
-        <count>3</count>
-        <picture>https://baxi.ru/upload/iblock/b1f/eco-life-124f-01.webp</picture>
-        <picture>https://baxi.ru/upload/iblock/b1f/eco-life-124f-02.webp</picture>
-        <description>Настенный газовый котёл мощностью 24 кВт с закрытой камерой сгорания.</description>
-        <barcode>4627155850011</barcode>
-        <weight>32</weight>
-        <dimensions>450/740/330</dimensions>
-        <warranty_days>730</warranty_days>
-        <param name="Мощность" unit="кВт">24</param>
-        <param name="КПД" unit="%">92.5</param>
-        <param name="Тип камеры сгорания">Закрытая</param>
-        <param name="Контуров">2</param>
+        <categoryId>647</categoryId>
+        <vat>VAT_0</vat>
+        <count>20</count>
+        <picture>https://avatars.mds.yandex.net/get-yastore/20412565/tl7j8wlnbfnlg62vrcd77d62f92pvwv6/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/p72ktbwscmncs68dcl7jpmvjljkr2gbf/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/7fgn456mxjmdb7257lbbvl8lgfllczj4/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/224ffsmt99t29vr6zjz6wp25l5jwpzkh/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/xclv2qwhm75tll8ccnp95jbg54r6lh26/orig</picture>
+        <dimensions>90.0/44.0/53.0</dimensions>
+        <weight>37.000</weight>
+        <param name="Диаметр дымоотвод. труб (коакс./раздельных)">(60-100)/80 мм</param>
+        <param name="Камера сгорания">закрытая</param>
+        <param name="Контур ГВС">одноконтурный</param>
+        <param name="Материал теплообменника">медь</param>
+        <param name="Мощность, кВт">31 кВт</param>
+        <param name="Тип котла">традиционный</param>
+        <param name="Тип установки">настенный</param>
+        <param name="Вид топлива">газ</param>
       </offer>
-      <offer id="A7722072" available="false">
-        <name>BAXI ECO Life 1.24i</name>
+      <offer id="109952" available="true">
+        <name>Котёл газовый настенный Baxi ECO Nova 1.24 F 24 кВт</name>
         <vendor>BAXI</vendor>
-        <vendorCode>A7722072</vendorCode>
-        <url>https://baxi.ru/catalog/gazovye-kotly/eco-life-124i/</url>
-        <price>65500</price>
+        <vendorCode>100023941</vendorCode>
+        <url>https://kit5577.yastore.yandex.ru/catalog/109952/</url>
+        <price>59640</price>
+        <oldprice>79515</oldprice>
         <currencyId>RUB</currencyId>
-        <categoryId>2</categoryId>
-        <count>0</count>
-        <picture>https://baxi.ru/upload/iblock/b1f/eco-life-124i-01.webp</picture>
-        <description>Настенный газовый котёл с открытой камерой сгорания, 24 кВт.</description>
-        <param name="Мощность" unit="кВт">24</param>
-        <param name="Тип камеры сгорания">Открытая</param>
+        <categoryId>647</categoryId>
+        <vat>VAT_0</vat>
+        <count>20</count>
+        <picture>https://avatars.mds.yandex.net/get-yastore/20412565/tl7j8wlnbfnlg62vrcd77d62f92pvwv6/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/p72ktbwscmncs68dcl7jpmvjljkr2gbf/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/7fgn456mxjmdb7257lbbvl8lgfllczj4/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/224ffsmt99t29vr6zjz6wp25l5jwpzkh/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/xclv2qwhm75tll8ccnp95jbg54r6lh26/orig</picture>
+        <dimensions>84.0/35.0/48.0</dimensions>
+        <weight>31.000</weight>
+        <param name="Диаметр дымоотвод. труб (коакс./раздельных)">(60-100)/80 мм</param>
+        <param name="Камера сгорания">закрытая</param>
+        <param name="Контур ГВС">одноконтурный</param>
+        <param name="Материал теплообменника">медь</param>
+        <param name="Мощность, кВт">24 кВт</param>
+        <param name="Тип котла">традиционный</param>
+        <param name="Тип установки">настенный</param>
+        <param name="Вид топлива">газ</param>
       </offer>
-      <offer id="A7113610" available="false">
-        <name>BAXI SLIM 1.300 Fi</name>
+      <offer id="109951" available="true">
+        <name>Котёл газовый настенный Baxi ECO Nova 31 F 31 кВт</name>
         <vendor>BAXI</vendor>
-        <vendorCode>A7113610</vendorCode>
-        <url>https://baxi.ru/catalog/gazovye-kotly/slim-1300fi/</url>
-        <price>189000</price>
+        <vendorCode>100023940</vendorCode>
+        <url>https://kit5577.yastore.yandex.ru/catalog/109951/</url>
+        <price>82220</price>
+        <oldprice>109630</oldprice>
         <currencyId>RUB</currencyId>
-        <categoryId>3</categoryId>
-        <count>0</count>
-        <picture>https://baxi.ru/upload/iblock/slim-300fi-01.webp</picture>
-        <description>Напольный газовый котёл SLIM мощностью 26–290 кВт.</description>
-        <param name="Мощность" unit="кВт">290</param>
-        <param name="Тип установки">Напольная</param>
+        <categoryId>647</categoryId>
+        <vat>VAT_0</vat>
+        <count>20</count>
+        <picture>https://avatars.mds.yandex.net/get-yastore/20412565/tl7j8wlnbfnlg62vrcd77d62f92pvwv6/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/p72ktbwscmncs68dcl7jpmvjljkr2gbf/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/7fgn456mxjmdb7257lbbvl8lgfllczj4/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/224ffsmt99t29vr6zjz6wp25l5jwpzkh/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/xclv2qwhm75tll8ccnp95jbg54r6lh26/orig</picture>
+        <dimensions>90.0/44.0/53.0</dimensions>
+        <weight>37.000</weight>
+        <param name="Диаметр дымоотвод. труб (коакс./раздельных)">(60-100)/80 мм</param>
+        <param name="Камера сгорания">закрытая</param>
+        <param name="Контур ГВС">двухконтурный</param>
+        <param name="Материал теплообменника">медь</param>
+        <param name="Мощность, кВт">31 кВт</param>
+        <param name="Тип котла">традиционный</param>
+        <param name="Тип установки">настенный</param>
+        <param name="Вид топлива">газ</param>
       </offer>
-      <offer id="JIG125W" available="true">
-        <name>BAXI SAG 3 125 водонагреватель</name>
+      <offer id="109950" available="true">
+        <name>Котёл газовый настенный Baxi ECO Nova 24 F 24 кВт</name>
         <vendor>BAXI</vendor>
-        <vendorCode>JIG125W</vendorCode>
-        <url>https://baxi.ru/catalog/vodogrejnye-kotly/sag3-125/</url>
-        <price>27900</price>
-        <oldprice>32000</oldprice>
+        <vendorCode>100023939</vendorCode>
+        <url>https://kit5577.yastore.yandex.ru/catalog/109950/</url>
+        <price>59920</price>
+        <oldprice>79895</oldprice>
         <currencyId>RUB</currencyId>
-        <categoryId>4</categoryId>
-        <count>15</count>
-        <picture>https://baxi.ru/upload/iblock/sag3-125-01.webp</picture>
-        <description>Накопительный водонагреватель объёмом 125 литров.</description>
-        <param name="Объём" unit="л">125</param>
-        <param name="Мощность" unit="кВт">2</param>
+        <categoryId>647</categoryId>
+        <vat>VAT_0</vat>
+        <count>20</count>
+        <picture>https://avatars.mds.yandex.net/get-yastore/20412565/tl7j8wlnbfnlg62vrcd77d62f92pvwv6/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/p72ktbwscmncs68dcl7jpmvjljkr2gbf/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/7fgn456mxjmdb7257lbbvl8lgfllczj4/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/224ffsmt99t29vr6zjz6wp25l5jwpzkh/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/xclv2qwhm75tll8ccnp95jbg54r6lh26/orig</picture>
+        <dimensions>84.0/35.0/48.0</dimensions>
+        <weight>31.000</weight>
+        <param name="Диаметр дымоотвод. труб (коакс./раздельных)">(60-100)/80 мм</param>
+        <param name="Камера сгорания">закрытая</param>
+        <param name="Контур ГВС">двухконтурный</param>
+        <param name="Материал теплообменника">медь</param>
+        <param name="Мощность, кВт">24 кВт</param>
+        <param name="Тип котла">традиционный</param>
+        <param name="Тип установки">настенный</param>
+        <param name="Вид топлива">газ</param>
+      </offer>
+      <offer id="109949" available="true">
+        <name>Котёл газовый настенный Baxi ECO Nova 18 F 18 кВт</name>
+        <vendor>BAXI</vendor>
+        <vendorCode>100023938</vendorCode>
+        <url>https://kit5577.yastore.yandex.ru/catalog/109949/</url>
+        <price>59140</price>
+        <oldprice>78850</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>647</categoryId>
+        <vat>VAT_0</vat>
+        <count>20</count>
+        <picture>https://avatars.mds.yandex.net/get-yastore/20412565/tl7j8wlnbfnlg62vrcd77d62f92pvwv6/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/p72ktbwscmncs68dcl7jpmvjljkr2gbf/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/7fgn456mxjmdb7257lbbvl8lgfllczj4/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/224ffsmt99t29vr6zjz6wp25l5jwpzkh/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/xclv2qwhm75tll8ccnp95jbg54r6lh26/orig</picture>
+        <dimensions>84.0/35.0/48.0</dimensions>
+        <weight>31.000</weight>
+        <param name="Диаметр дымоотвод. труб (коакс./раздельных)">(60-100)/80 мм</param>
+        <param name="Камера сгорания">закрытая</param>
+        <param name="Контур ГВС">двухконтурный</param>
+        <param name="Материал теплообменника">медь</param>
+        <param name="Мощность, кВт">18 кВт</param>
+        <param name="Тип котла">традиционный</param>
+        <param name="Тип установки">настенный</param>
+        <param name="Вид топлива">газ</param>
+      </offer>
+      <offer id="109948" available="true">
+        <name>Котёл газовый настенный Baxi ECO Nova 14 F 14 кВт</name>
+        <vendor>BAXI</vendor>
+        <vendorCode>100023937</vendorCode>
+        <url>https://kit5577.yastore.yandex.ru/catalog/109948/</url>
+        <price>58350</price>
+        <oldprice>77805</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>647</categoryId>
+        <vat>VAT_0</vat>
+        <count>20</count>
+        <picture>https://avatars.mds.yandex.net/get-yastore/20412565/tl7j8wlnbfnlg62vrcd77d62f92pvwv6/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/p72ktbwscmncs68dcl7jpmvjljkr2gbf/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/7fgn456mxjmdb7257lbbvl8lgfllczj4/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/224ffsmt99t29vr6zjz6wp25l5jwpzkh/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/xclv2qwhm75tll8ccnp95jbg54r6lh26/orig</picture>
+        <dimensions>84.0/35.0/48.0</dimensions>
+        <weight>31.000</weight>
+        <param name="Диаметр дымоотвод. труб (коакс./раздельных)">(60-100)/80 мм</param>
+        <param name="Камера сгорания">закрытая</param>
+        <param name="Контур ГВС">двухконтурный</param>
+        <param name="Материал теплообменника">медь</param>
+        <param name="Мощность, кВт">14 кВт</param>
+        <param name="Тип котла">традиционный</param>
+        <param name="Тип установки">настенный</param>
+        <param name="Вид топлива">газ</param>
+      </offer>
+      <offer id="109947" available="true">
+        <name>Котёл газовый настенный Baxi ECO Nova 10 F 10 кВт</name>
+        <vendor>BAXI</vendor>
+        <vendorCode>100023936</vendorCode>
+        <url>https://kit5577.yastore.yandex.ru/catalog/109947/</url>
+        <price>58000</price>
+        <oldprice>77330</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>647</categoryId>
+        <vat>VAT_0</vat>
+        <count>20</count>
+        <picture>https://avatars.mds.yandex.net/get-yastore/20412565/tl7j8wlnbfnlg62vrcd77d62f92pvwv6/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/p72ktbwscmncs68dcl7jpmvjljkr2gbf/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/7fgn456mxjmdb7257lbbvl8lgfllczj4/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/224ffsmt99t29vr6zjz6wp25l5jwpzkh/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/xclv2qwhm75tll8ccnp95jbg54r6lh26/orig</picture>
+        <dimensions>84.0/35.0/48.0</dimensions>
+        <weight>31.000</weight>
+        <param name="Диаметр дымоотвод. труб (коакс./раздельных)">(60-100)/80 мм</param>
+        <param name="Камера сгорания">закрытая</param>
+        <param name="Контур ГВС">двухконтурный</param>
+        <param name="Материал теплообменника">медь</param>
+        <param name="Мощность, кВт">10 кВт</param>
+        <param name="Тип котла">традиционный</param>
+        <param name="Тип установки">настенный</param>
+        <param name="Вид топлива">газ</param>
+      </offer>
+      <offer id="109946" available="true">
+        <name>Котёл газовый настенный Baxi ECO Classic 24 F 24 кВт</name>
+        <vendor>BAXI</vendor>
+        <vendorCode>100021537</vendorCode>
+        <url>https://kit5577.yastore.yandex.ru/catalog/109946/</url>
+        <price>49950</price>
+        <oldprice>66595</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>647</categoryId>
+        <vat>VAT_0</vat>
+        <count>20</count>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/vtrzw5x7lmb9ffc5k44vtz7bprt2klt7/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/pc44qv5l4tcvclg72cg69f52jtw69ctr/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/9pc8pwjsdpjsp57vmnl279q4fmb4wn6q/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/20412565/cwpmkgndd2vghg24qkf2fqtz5756dvqd/orig</picture>
+        <dimensions>84.0/35.0/48.0</dimensions>
+        <weight>31.000</weight>
+        <param name="Диаметр дымоотвод. труб (коакс./раздельных)">(60-100)/80 мм</param>
+        <param name="Камера сгорания">закрытая</param>
+        <param name="Контур ГВС">двухконтурный</param>
+        <param name="Материал теплообменника">нержавеющая сталь</param>
+        <param name="Мощность, кВт">24 кВт</param>
+        <param name="Тип котла">традиционный</param>
+        <param name="Тип установки">настенный</param>
+        <param name="Вид топлива">газ</param>
+      </offer>
+      <offer id="109945" available="true">
+        <name>Котёл газовый настенный Baxi ECO Classic 18 F 18 кВт</name>
+        <vendor>BAXI</vendor>
+        <vendorCode>100021536</vendorCode>
+        <url>https://kit5577.yastore.yandex.ru/catalog/109945/</url>
+        <price>49730</price>
+        <oldprice>66310</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>647</categoryId>
+        <vat>VAT_0</vat>
+        <count>20</count>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/vtrzw5x7lmb9ffc5k44vtz7bprt2klt7/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/pc44qv5l4tcvclg72cg69f52jtw69ctr/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/9pc8pwjsdpjsp57vmnl279q4fmb4wn6q/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/20412565/cwpmkgndd2vghg24qkf2fqtz5756dvqd/orig</picture>
+        <dimensions>84.0/35.0/48.0</dimensions>
+        <weight>31.000</weight>
+        <param name="Диаметр дымоотвод. труб (коакс./раздельных)">(60-100)/80 мм</param>
+        <param name="Камера сгорания">закрытая</param>
+        <param name="Контур ГВС">двухконтурный</param>
+        <param name="Материал теплообменника">нержавеющая сталь</param>
+        <param name="Мощность, кВт">18 кВт</param>
+        <param name="Тип котла">традиционный</param>
+        <param name="Тип установки">настенный</param>
+        <param name="Вид топлива">газ</param>
+      </offer>
+      <offer id="109944" available="true">
+        <name>Котёл газовый настенный Baxi ECO Classic 14 F 14 кВт</name>
+        <vendor>BAXI</vendor>
+        <vendorCode>100022867</vendorCode>
+        <url>https://kit5577.yastore.yandex.ru/catalog/109944/</url>
+        <price>49520</price>
+        <oldprice>66025</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>647</categoryId>
+        <vat>VAT_0</vat>
+        <count>20</count>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/vtrzw5x7lmb9ffc5k44vtz7bprt2klt7/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/pc44qv5l4tcvclg72cg69f52jtw69ctr/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/9pc8pwjsdpjsp57vmnl279q4fmb4wn6q/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/20412565/cwpmkgndd2vghg24qkf2fqtz5756dvqd/orig</picture>
+        <dimensions>84.0/35.0/48.0</dimensions>
+        <weight>31.000</weight>
+        <param name="Диаметр дымоотвод. труб (коакс./раздельных)">(60-100)/80 мм</param>
+        <param name="Камера сгорания">закрытая</param>
+        <param name="Контур ГВС">двухконтурный</param>
+        <param name="Материал теплообменника">нержавеющая сталь</param>
+        <param name="Мощность, кВт">14 кВт</param>
+        <param name="Тип котла">традиционный</param>
+        <param name="Тип установки">настенный</param>
+        <param name="Вид топлива">газ</param>
+      </offer>
+      <offer id="109943" available="true">
+        <name>Котёл газовый настенный Baxi ECO Classic 10 F 10 кВт</name>
+        <vendor>BAXI</vendor>
+        <vendorCode>100021534</vendorCode>
+        <url>https://kit5577.yastore.yandex.ru/catalog/109943/</url>
+        <price>49380</price>
+        <oldprice>65835</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>647</categoryId>
+        <vat>VAT_0</vat>
+        <count>20</count>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/vtrzw5x7lmb9ffc5k44vtz7bprt2klt7/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/pc44qv5l4tcvclg72cg69f52jtw69ctr/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/9pc8pwjsdpjsp57vmnl279q4fmb4wn6q/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/20412565/cwpmkgndd2vghg24qkf2fqtz5756dvqd/orig</picture>
+        <dimensions>84.0/35.0/48.0</dimensions>
+        <weight>31.000</weight>
+        <param name="Диаметр дымоотвод. труб (коакс./раздельных)">(60-100)/80 мм</param>
+        <param name="Камера сгорания">закрытая</param>
+        <param name="Контур ГВС">двухконтурный</param>
+        <param name="Материал теплообменника">нержавеющая сталь</param>
+        <param name="Мощность, кВт">10 кВт</param>
+        <param name="Тип котла">традиционный</param>
+        <param name="Тип установки">настенный</param>
+        <param name="Вид топлива">газ</param>
+      </offer>
+      <offer id="109931" available="true">
+        <name>Котёл газовый настенный BAXI LUNA DUO-TEC MP 1.70 65кВт</name>
+        <vendor>BAXI</vendor>
+        <vendorCode>7104052--</vendorCode>
+        <url>https://kit5577.yastore.yandex.ru/catalog/109931/</url>
+        <price>317990</price>
+        <oldprice>423985</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>648</categoryId>
+        <vat>VAT_0</vat>
+        <count>20</count>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/dlr5cktzwkwsx678nmdq2hzzrpwjpptl/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/l6wmndfx2w5wb7bh6fc45cvtw5qxqbn9/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/20412565/5qrdmhrx9mz5l6mrf6hrdh44zk28swvh/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/v7hwwv5zx779xzkf5dtdttfhc45j7hlr/orig</picture>
+        <description>Модели котлов в линейке LUNA Duo-tec MP/MP+ характеризуются работой с коэффициентом мощности 1 к 9. Оборудование этой серии может быть частью цепочки из шестнадцати котлов. В изготовлении этих моделей использованы новейшие разработки. Они легко монтируются и просто управляются во время использования. Встроенный высококачественный насос контролируется электроникой, в результате чего может адаптироваться под особенности системы отопления, экономить электричество и балансировать на уровне оптимальной температуры. Прогрессивная горелка разработана для полного предварительного смешения воздуха и газа.</description>
+        <dimensions>90.0/54.0/56.0</dimensions>
+        <weight>54.000</weight>
+        <param name="Диаметр дымоотвод. труб (коакс./раздельных)">(80-125)/80 мм</param>
+        <param name="Камера сгорания">закрытая</param>
+        <param name="Контур ГВС">одноконтурный</param>
+        <param name="Материал теплообменника">нержавеющая сталь</param>
+        <param name="Мощность, кВт">65</param>
+        <param name="Тип котла">конденсационный</param>
+        <param name="Тип установки">настенный</param>
+        <param name="Вид топлива">газ</param>
+      </offer>
+      <offer id="109930" available="true">
+        <name>Котёл газовый настенный BAXI LUNA DUO-TEC MP 1.60 55кВт</name>
+        <vendor>BAXI</vendor>
+        <vendorCode>7104051--</vendorCode>
+        <url>https://kit5577.yastore.yandex.ru/catalog/109930/</url>
+        <price>284640</price>
+        <oldprice>379525</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>648</categoryId>
+        <vat>VAT_0</vat>
+        <count>20</count>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/dlr5cktzwkwsx678nmdq2hzzrpwjpptl/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/l6wmndfx2w5wb7bh6fc45cvtw5qxqbn9/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/20412565/5qrdmhrx9mz5l6mrf6hrdh44zk28swvh/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/v7hwwv5zx779xzkf5dtdttfhc45j7hlr/orig</picture>
+        <description>Модели котлов в линейке LUNA Duo-tec MP/MP+ характеризуются работой с коэффициентом мощности 1 к 9. Оборудование этой серии может быть частью цепочки из шестнадцати котлов. В изготовлении этих моделей использованы новейшие разработки. Они легко монтируются и просто управляются во время использования. Встроенный высококачественный насос контролируется электроникой, в результате чего может адаптироваться под особенности системы отопления, экономить электричество и балансировать на уровне оптимальной температуры. Прогрессивная горелка разработана для полного предварительного смешения воздуха и газа.</description>
+        <dimensions>90.0/42.0/54.0</dimensions>
+        <weight>44.000</weight>
+        <param name="Диаметр дымоотвод. труб (коакс./раздельных)">(80-125)/80 мм</param>
+        <param name="Камера сгорания">закрытая</param>
+        <param name="Контур ГВС">одноконтурный</param>
+        <param name="Материал теплообменника">нержавеющая сталь</param>
+        <param name="Мощность, кВт">55</param>
+        <param name="Тип котла">конденсационный</param>
+        <param name="Тип установки">настенный</param>
+        <param name="Вид топлива">газ</param>
+      </offer>
+      <offer id="109929" available="true">
+        <name>Котёл газовый настенный BAXI LUNA DUO-TEC MP 1.50 45кВт</name>
+        <vendor>BAXI</vendor>
+        <vendorCode>7104050--</vendorCode>
+        <url>https://kit5577.yastore.yandex.ru/catalog/109929/</url>
+        <price>257360</price>
+        <oldprice>343140</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>648</categoryId>
+        <vat>VAT_0</vat>
+        <count>9</count>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/dlr5cktzwkwsx678nmdq2hzzrpwjpptl/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/l6wmndfx2w5wb7bh6fc45cvtw5qxqbn9/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/20412565/5qrdmhrx9mz5l6mrf6hrdh44zk28swvh/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/v7hwwv5zx779xzkf5dtdttfhc45j7hlr/orig</picture>
+        <description>Модели котлов в линейке LUNA Duo-tec MP/MP+ характеризуются работой с коэффициентом мощности 1 к 9. Оборудование этой серии может быть частью цепочки из шестнадцати котлов. В изготовлении этих моделей использованы новейшие разработки. Они легко монтируются и просто управляются во время использования. Встроенный высококачественный насос контролируется электроникой, в результате чего может адаптироваться под особенности системы отопления, экономить электричество и балансировать на уровне оптимальной температуры. Прогрессивная горелка разработана для полного предварительного смешения воздуха и газа.</description>
+        <dimensions>90.0/42.0/54.0</dimensions>
+        <weight>44.000</weight>
+        <param name="Диаметр дымоотвод. труб (коакс./раздельных)">(80-125)/80 мм</param>
+        <param name="Камера сгорания">закрытая</param>
+        <param name="Контур ГВС">одноконтурный</param>
+        <param name="Материал теплообменника">нержавеющая сталь</param>
+        <param name="Мощность, кВт">45</param>
+        <param name="Тип котла">конденсационный</param>
+        <param name="Тип установки">настенный</param>
+        <param name="Вид топлива">газ</param>
+      </offer>
+      <offer id="109928" available="true">
+        <name>Котёл газовый настенный BAXI LUNA DUO-TEC MP 1.35 33,8кВт</name>
+        <vendor>BAXI</vendor>
+        <vendorCode>7106815--</vendorCode>
+        <url>https://kit5577.yastore.yandex.ru/catalog/109928/</url>
+        <price>229920</price>
+        <oldprice>306565</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>648</categoryId>
+        <vat>VAT_0</vat>
+        <count>18</count>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19393785/dlr5cktzwkwsx678nmdq2hzzrpwjpptl/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/l6wmndfx2w5wb7bh6fc45cvtw5qxqbn9/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/20412565/5qrdmhrx9mz5l6mrf6hrdh44zk28swvh/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/19260921/v7hwwv5zx779xzkf5dtdttfhc45j7hlr/orig</picture>
+        <description>Модели котлов в линейке LUNA Duo-tec MP/MP+ характеризуются работой с коэффициентом мощности 1 к 9. Оборудование этой серии может быть частью цепочки из шестнадцати котлов. В изготовлении этих моделей использованы новейшие разработки. Они легко монтируются и просто управляются во время использования. Встроенный высококачественный насос контролируется электроникой, в результате чего может адаптироваться под особенности системы отопления, экономить электричество и балансировать на уровне оптимальной температуры. Прогрессивная горелка разработана для полного предварительного смешения воздуха и газа.</description>
+        <dimensions>90.0/54.0/42.0</dimensions>
+        <weight>44.000</weight>
+        <param name="Диаметр дымоотвод. труб (коакс./раздельных)">(80-125)/80 мм</param>
+        <param name="Камера сгорания">закрытая</param>
+        <param name="Контур ГВС">одноконтурный</param>
+        <param name="Материал теплообменника">нержавеющая сталь</param>
+        <param name="Мощность, кВт">33.8</param>
+        <param name="Тип котла">конденсационный</param>
+        <param name="Тип установки">настенный</param>
+        <param name="Вид топлива">газ</param>
+      </offer>
+      <offer id="102799" available="true">
+        <name>Котёл газовый двухконтурный Baxi LUNA-3 240 i 24кВт</name>
+        <vendor>BAXI</vendor>
+        <vendorCode>CSE45224366-</vendorCode>
+        <url>https://kit5577.yastore.yandex.ru/catalog/102799/</url>
+        <price>113954</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>648</categoryId>
+        <vat>NO_VAT</vat>
+        <count>10</count>
+        <picture>https://avatars.mds.yandex.net/get-yastore/14627871/9cfjjfh4wdqkpqx9nrq2pzhddz5q4sm5/orig</picture>
+        <picture>https://avatars.mds.yandex.net/get-yastore/14319028/6h45lqr4sjdfm9t4hnrcwxvttdhb877v/orig</picture>
+        <description>Высокопроизводительные котлы третьего поколения обеспечивают максимальный комфорт под вашим управлением. Передовая электронная плата, самодиагностика и возможность недельного программирования гарантируют высокую надёжность работы котла, а также простоту использования и обслуживания. Котлы LUNA-3 оборудованы широким жидкокристаллическим дисплеем, на котором отображается вся информация о работе котла.
+
+Газовая система 
+
+Непрерывная электронная модуляция пламени в режимах отопления и ГВС; 
+Котлы адаптированы к российским условиям. Устойчиво работают при понижении входного давления природного газа до 5 мбар; 
+Рассекатели пламени на горелке сделаны из нержавеющей стали; 
+Возможна перенастройка для работы на сжиженном газе. 
+
+Гидравлическая система 
+
+Турбинный датчик протока горячей воды (расходомер); 
+Энергосберегающий циркуляционный насос с автоматическим воздухоотводчиком; 
+Первичный медный теплообменник, покрытый специальным составом для дополнительной защиты от коррозии; 
+Вторичный пластинчатый теплообменник из нержавеющей стали; 
+Латунный трёхходовой клапан с электрическим сервоприводом (в двухконтурных моделях); 
+Манометр; 
+Автоматический байпас; 
+Постциркуляция насоса; 
+Фильтр на входе холодной воды; 
+Встроенный трёхходовой клапан для бойлера (без сервопривода) в одноконтурных моделях. 
+
+Температурный контроль 
+
+Два диапазона регулирования температуры в системе отопления: 30—85°С и 30—45°С (режим «тёплые полы»); 
+Встроенная погодозависимая автоматика; 
+Регулирование и автоматическое поддержание заданной температуры в контурах отопления и ГВС; 
+Цифровая индикация температуры; 
+Возможность подключения комнатного термостата. 
+
+Устройства контроля и безопасности 
+
+Жидкокристаллический дисплей; 
+Электронная система самодиагностики и запоминание последних ошибок в работе; 
+Возможность вывода сигнала о блокировке котла на пульт диспетчера; 
+Ионизационный контроль пламени; 
+Системы защиты от блокировки насоса и трёхходового клапана (включаются автоматически каждые 24 ч); 
+Защитный термостат от перегрева теплоносителя в первичном теплообменнике; 
+Датчик тяги для контроля за безопасным удалением продуктов сгорания (пневмореле — для моделей с закрытой камерой сгорания, термостат — для моделей с открытой камерой); 
+Прессостат в системе отопления — срабатывает при недостатке давления теплоносителя; 
+Предохранительный клапан в контуре отопления (3 бар); 
+Система защиты от замерзания в контурах отопления и ГВС.</description>
+        <dimensions>90.0/53.0/44.0</dimensions>
+        <weight>38.500</weight>
+        <param name="Безопасность">Газ-контроль, Защита от замерзания, Защита от перегрева</param>
+        <param name="Цвет товара">белый</param>
+        <param name="Глубина, мм">345</param>
+        <param name="Количество контуров">Двухконтурный</param>
+        <param name="Количество заводских упаковок">1</param>
+        <param name="Макс. давление воды в контуре отопления, бар">3</param>
+        <param name="Макс. температура теплоносителя, °C">85</param>
+        <param name="Макс. температура в контуре ГВС, °C">65</param>
+        <param name="Макс. тепловая мощность, кВт">24</param>
+        <param name="Мин. температура теплоносителя, °C">30</param>
+        <param name="Напряжение сети">220-240В</param>
+        <param name="Особенности котла">Встроенный расширительный бак, Встроенный циркуляционный насос, Манометр, Модуляция пламени</param>
+        <param name="Отапливаемая площадь, кв. м">240</param>
+        <param name="Подключаемая эл. сеть">Однофазная</param>
+        <param name="Подключение отопительного контура">3/4"</param>
+        <param name="Ширина, мм">450</param>
+        <param name="Страна-изготовитель">Италия</param>
+        <param name="Вид камеры сгорания">Открытая</param>
+        <param name="Вид топлива">Газ</param>
+        <param name="Вид установки котла">Настенный</param>
       </offer>
     </offers>
+    <collections/>
+    <delivery>true</delivery>
   </shop>
 </yml_catalog>
