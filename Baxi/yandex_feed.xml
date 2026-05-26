@@ -1,0 +1,84 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<yml_catalog date="2026-05-26T09:25+03:00">
+  <!-- Сгенерировано: 2026-05-26 09:25 МСК | Источник: https://baxi.ru/catalog.xml | Товаров: 4 | В наличии: 2 | Обновлено цен: 4 | Обновлено остатков: 4 -->
+  <shop>
+    <name>Тепло в доме</name>
+    <company>ООО Тепло</company>
+    <url>https://teplo.ru</url>
+    <currencies>
+      <currency id="RUB" rate="1"/>
+    </currencies>
+    <categories>
+      <category id="1">Газовые котлы</category>
+      <category id="2" parentId="1">Настенные котлы</category>
+      <category id="3" parentId="1">Напольные котлы</category>
+      <category id="4">Водонагреватели</category>
+    </categories>
+    <offers>
+      <offer id="A7722071" available="true">
+        <name>BAXI ECO Life 1.24F</name>
+        <vendor>BAXI</vendor>
+        <vendorCode>A7722071</vendorCode>
+        <url>https://baxi.ru/catalog/gazovye-kotly/eco-life-124f/</url>
+        <price>71990</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <count>3</count>
+        <picture>https://baxi.ru/upload/iblock/b1f/eco-life-124f-01.webp</picture>
+        <picture>https://baxi.ru/upload/iblock/b1f/eco-life-124f-02.webp</picture>
+        <description>Настенный газовый котёл мощностью 24 кВт с закрытой камерой сгорания.</description>
+        <barcode>4627155850011</barcode>
+        <weight>32</weight>
+        <dimensions>450/740/330</dimensions>
+        <warranty_days>730</warranty_days>
+        <param name="Мощность" unit="кВт">24</param>
+        <param name="КПД" unit="%">92.5</param>
+        <param name="Тип камеры сгорания">Закрытая</param>
+        <param name="Контуров">2</param>
+      </offer>
+      <offer id="A7722072" available="false">
+        <name>BAXI ECO Life 1.24i</name>
+        <vendor>BAXI</vendor>
+        <vendorCode>A7722072</vendorCode>
+        <url>https://baxi.ru/catalog/gazovye-kotly/eco-life-124i/</url>
+        <price>65500</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>2</categoryId>
+        <count>0</count>
+        <picture>https://baxi.ru/upload/iblock/b1f/eco-life-124i-01.webp</picture>
+        <description>Настенный газовый котёл с открытой камерой сгорания, 24 кВт.</description>
+        <param name="Мощность" unit="кВт">24</param>
+        <param name="Тип камеры сгорания">Открытая</param>
+      </offer>
+      <offer id="A7113610" available="false">
+        <name>BAXI SLIM 1.300 Fi</name>
+        <vendor>BAXI</vendor>
+        <vendorCode>A7113610</vendorCode>
+        <url>https://baxi.ru/catalog/gazovye-kotly/slim-1300fi/</url>
+        <price>189000</price>
+        <currencyId>RUB</currencyId>
+        <categoryId>3</categoryId>
+        <count>0</count>
+        <picture>https://baxi.ru/upload/iblock/slim-300fi-01.webp</picture>
+        <description>Напольный газовый котёл SLIM мощностью 26–290 кВт.</description>
+        <param name="Мощность" unit="кВт">290</param>
+        <param name="Тип установки">Напольная</param>
+      </offer>
+      <offer id="JIG125W" available="true">
+        <name>BAXI SAG 3 125 водонагреватель</name>
+        <vendor>BAXI</vendor>
+        <vendorCode>JIG125W</vendorCode>
+        <url>https://baxi.ru/catalog/vodogrejnye-kotly/sag3-125/</url>
+        <price>27900</price>
+        <oldprice>32000</oldprice>
+        <currencyId>RUB</currencyId>
+        <categoryId>4</categoryId>
+        <count>15</count>
+        <picture>https://baxi.ru/upload/iblock/sag3-125-01.webp</picture>
+        <description>Накопительный водонагреватель объёмом 125 литров.</description>
+        <param name="Объём" unit="л">125</param>
+        <param name="Мощность" unit="кВт">2</param>
+      </offer>
+    </offers>
+  </shop>
+</yml_catalog>
